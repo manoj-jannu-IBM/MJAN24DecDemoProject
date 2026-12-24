@@ -1,0 +1,10 @@
+version: "1.0"
+projectName: MJAN24DecDemoProject
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: WFTest_DADA
+    type: workflow
+    uid: fl917f3e06f27a67027cc9c4
+    stepId: a0
+    reference: GB_1:readGlobalvariable
